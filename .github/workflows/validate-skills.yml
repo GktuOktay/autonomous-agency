@@ -2,15 +2,9 @@ name: Validate Skills
 
 on:
   push:
-    paths:
-      - 'src/skills/**'
-      - 'setup.py'
-      - '.claude/skills/**'
+    branches: [test, main]
   pull_request:
-    paths:
-      - 'src/skills/**'
-      - 'setup.py'
-      - '.claude/skills/**'
+    branches: [test, main]
 
 jobs:
   validate:
