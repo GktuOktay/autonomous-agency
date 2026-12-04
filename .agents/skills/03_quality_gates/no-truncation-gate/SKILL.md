@@ -1,5 +1,5 @@
 ---
-name: Full Output Enforcement
+name: no-truncation-gate
 description: Yapay zeka asistanının kod üretimi ve açıklamalarında hiçbir zaman kısaltma, atlama veya eksik bilgi vermemesini sağlayan meta-yetenek. "Geri kalanı aynı", "..." gibi tembel çıktıları engeller.
 ---
 

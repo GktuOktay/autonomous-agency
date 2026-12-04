@@ -1,5 +1,5 @@
 ---
-name: Brandkit Management
+name: brandkit
 description: "Marka tutarlılığını sağlamak için marka kimliği, logo kullanımı, tipografi, renk paletleri ve görsel kuralların yönetimi."
 alwaysApply: false
 ---

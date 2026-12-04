@@ -1,5 +1,5 @@
 ---
-name: Smart Codebase Exploration
+name: smart-explore-tool
 description: "Büyük ve karmaşık kod tabanlarında akıllı gezinme, giriş noktalarını bulma ve kod yapısını anlama taktikleri."
 ---
 

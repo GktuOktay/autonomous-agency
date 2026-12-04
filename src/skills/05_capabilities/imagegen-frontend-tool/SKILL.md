@@ -1,5 +1,5 @@
 ---
-name: imagegen-frontend
+name: imagegen-frontend-tool
 description: "Frontend projeleri için yapay zeka görsel oluşturma rehberi: web hero görselleri, mobil varlıklar, ikonlar ve pazarlama görselleri."
 ---
 

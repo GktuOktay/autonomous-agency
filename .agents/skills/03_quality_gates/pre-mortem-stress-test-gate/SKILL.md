@@ -1,5 +1,5 @@
 ---
-name: pre-mortem-stress-test
+name: pre-mortem-stress-test-gate
 description: "Mimari ve sistem kararlarında 'Bu sistem canlıda patlarsa nereden patlar?' analizi yapan stres testi skill'i."
 alwaysApply: false
 ---

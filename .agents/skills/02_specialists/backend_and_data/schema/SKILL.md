@@ -1,5 +1,5 @@
 ---
-name: Schema Design
+name: schema
 description: "İlişkisel veri tabanları, NoSQL ve API'ler için ölçeklenebilir ve güvenli şema tasarım kalıpları."
 ---
 

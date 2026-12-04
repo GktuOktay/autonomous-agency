@@ -1,5 +1,5 @@
 ---
-name: Apple Human Interface Guidelines (HIG) Design
+name: apple-design
 description: "iOS, macOS ve visionOS için Apple Human Interface Guidelines (İnsan Arayüzü Yönergeleri) tabanlı uygulama tasarımı ve geliştirme becerisi."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: pdf
+name: pdf-tool
 description: "PDF belgeleri oluşturmak, okumak ve dönüştürmek için yetenek."
 license: Proprietary. LICENSE.txt has complete terms
 ---

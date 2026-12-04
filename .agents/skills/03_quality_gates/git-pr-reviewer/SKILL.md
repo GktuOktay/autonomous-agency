@@ -1,5 +1,5 @@
 ---
-name: Git PR Reviewer
+name: git-pr-reviewer
 description: "Pull Request (PR) oluşturma ve kod inceleme (code review) süreçleri için standartlar ve yapıcı geri bildirim."
 alwaysApply: false
 ---

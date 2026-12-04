@@ -1,5 +1,5 @@
 ---
-name: Git Repo Setup
+name: git-repo-setup-workflow
 description: "GitHub repo kurulumu ve topluluk standartları için en iyi uygulamalar (README, CONTRIBUTING, kurallar)."
 alwaysApply: false
 ---

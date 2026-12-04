@@ -1,5 +1,5 @@
 ---
-name: Git Conventional Commits
+name: git-conventional-commits-workflow
 description: "Git commit mesajları ve branch isimlendirme standartlarını belirler. Conventional Commits kurallarını uygular."
 alwaysApply: false
 ---
