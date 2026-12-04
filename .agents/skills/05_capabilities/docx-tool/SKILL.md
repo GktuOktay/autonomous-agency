@@ -1,5 +1,5 @@
 ---
-name: docx
+name: docx-tool
 description: "Word (.docx) belgeleri oluşturmak, okumak ve düzenlemek için yetenek."
 license: Proprietary. LICENSE.txt has complete terms
 ---

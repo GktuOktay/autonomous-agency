@@ -1,5 +1,5 @@
 ---
-name: Learn Unfamiliar Codebase
+name: learn-codebase-tool
 description: "Bilinmeyen veya büyük kod tabanlarını hızlıca anlama, analiz etme ve gezinme yeteneği."
 ---
 

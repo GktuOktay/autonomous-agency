@@ -1,5 +1,5 @@
 ---
-name: Onboarding Flow Design
+name: onboarding
 description: "Web ve mobil uygulamalar için ilk kullanım deneyimi (FTUE), aşamalı bilgilendirme ve kullanıcı karşılama süreçlerinin tasarımı."
 ---
 

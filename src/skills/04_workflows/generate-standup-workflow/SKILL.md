@@ -1,5 +1,5 @@
 ---
-name: Daily Standup Generator
+name: generate-standup-workflow
 description: "Günlük standup (geliştirme) raporlarını kısa, öz ve yapılandırılmış bir şekilde oluşturma kuralları."
 alwaysApply: false
 ---

@@ -1,5 +1,5 @@
 ---
-name: UX/UI Copywriting
+name: copywriting
 description: "Açık ve anlaşılır eyleme çağrı (CTA), hata mesajları ve kullanıcı arayüzü metinleri yazma kuralları."
 alwaysApply: false
 ---
