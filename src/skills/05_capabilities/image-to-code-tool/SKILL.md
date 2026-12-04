@@ -1,5 +1,5 @@
 ---
-name: Image to Code Conversion
+name: image-to-code-tool
 description: "Ekran görüntüleri, mockup'lar veya tasarım dosyalarını (Figma vb.) analiz ederek piksel mükemmelliğinde, duyarlı (responsive) ve temiz koda dönüştürme."
 ---
 

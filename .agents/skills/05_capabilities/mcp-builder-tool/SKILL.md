@@ -1,5 +1,5 @@
 ---
-name: mcp-builder
+name: mcp-builder-tool
 description: "MCP (Model Context Protocol) sunucuları geliştirmek ve bağlamak için yetenek."
 license: Complete terms in LICENSE.txt
 ---

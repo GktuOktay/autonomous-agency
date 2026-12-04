@@ -1,5 +1,5 @@
 ---
-name: Project Planning & Task Breakdown
+name: make-plan
 description: "Yazılım geliştirme projeleri için detaylı planlama ve görev dağılımı (breakdown) yeteneği."
 ---
 

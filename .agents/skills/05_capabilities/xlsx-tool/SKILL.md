@@ -1,5 +1,5 @@
 ---
-name: xlsx
+name: xlsx-tool
 description: "Excel (.xlsx) tabloları ve veri hesaplama dosyaları oluşturmak/okumak için yetenek."
 license: Proprietary. LICENSE.txt has complete terms
 ---

@@ -1,5 +1,5 @@
 ---
-name: UI Library Selection
+name: pick-ui-library
 description: "Projeler için doğru UI bileşen kütüphanesini seçme rehberi; performans, erişilebilirlik ve bakım kriterlerini içerir."
 ---
 

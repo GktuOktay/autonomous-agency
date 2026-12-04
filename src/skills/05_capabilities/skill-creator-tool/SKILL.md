@@ -1,5 +1,5 @@
 ---
-name: skill-creator
+name: skill-creator-tool
 description: "Yeni yetenekler (Skill) ve entegrasyonlar geliştirmek için yetenek."
 ---
 

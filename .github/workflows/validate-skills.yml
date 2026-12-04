@@ -2,15 +2,9 @@ name: Validate Skills
 
 on:
   push:
-    paths:
-      - 'src/skills/**'
-      - 'setup.py'
-      - '.claude/skills/**'
+    branches: [test, main]
   pull_request:
-    paths:
-      - 'src/skills/**'
-      - 'setup.py'
-      - '.claude/skills/**'
+    branches: [test, main]
 
 jobs:
   validate:
@@ -77,6 +71,8 @@ jobs:
 
           for filepath in sorted(glob.glob("src/skills/**/SKILL.md", recursive=True)):
               skill_dir = os.path.basename(os.path.dirname(filepath))
+              if skill_dir == "_TEMPLATE":
+                  continue
 
               # Directory name convention: kebab-case
               if not VALID_NAME.match(skill_dir):
@@ -136,10 +132,10 @@ jobs:
           print(f"✓ No duplicate skill names found ({len(names)} unique skills)")
           EOF
 
-      - name: 4 — Build test (setup.py --skills-only)
-        run: python3 setup.py --skills-only
+      - name: 4 — Build test (setup.py --cursor-only)
+        run: python3 setup.py --cursor-only
 
-      - name: 5 — Verify .claude/skills/ sync
+      - name: 5 — Verify compiled Cursor rules sync
         run: |
           python3 - <<'EOF'
           import glob, sys, os
@@ -147,20 +143,21 @@ jobs:
           src_skills = set(
               os.path.basename(os.path.dirname(p))
               for p in glob.glob("src/skills/**/SKILL.md", recursive=True)
+              if os.path.basename(os.path.dirname(p)) != "_TEMPLATE"
           )
-          claude_skills = set(
-              os.path.basename(os.path.dirname(p))
-              for p in glob.glob(".claude/skills/*/SKILL.md")
+          compiled_rules = set(
+              os.path.splitext(os.path.basename(p))[0]
+              for p in glob.glob("rules/*.mdc")
           )
 
-          missing = src_skills - claude_skills
+          missing = src_skills - compiled_rules
           if missing:
-              print(f"\n❌ {len(missing)} skill(s) missing from .claude/skills/ after build:\n")
+              print(f"\n❌ {len(missing)} skill(s) missing from rules/*.mdc after build:\n")
               for s in sorted(missing):
                   print(f"  - {s}")
               sys.exit(1)
 
-          print(f"✓ .claude/skills/ in sync: {len(claude_skills)} skills")
+          print(f"✓ Compiled rules in sync: {len(compiled_rules)} skills")
           EOF
 
       - name: Summary

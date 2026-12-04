@@ -1,5 +1,5 @@
 ---
-name: Git Issue Manager
+name: git-issue-manager
 description: "GitHub/GitLab issue yönetimi için en iyi uygulamalar. Etkili hata raporları, özellik istekleri yazma ve etiketleme."
 alwaysApply: false
 ---

@@ -1,5 +1,5 @@
 ---
-name: design-taste-frontend
+name: design-taste-frontend-gate
 description: "Frontend tasarım zevki rehberi: modern web ve mobil arayüzler için tipografi, renk, boşluk, düzen kalıpları ve görsel kalite standartları."
 ---
 

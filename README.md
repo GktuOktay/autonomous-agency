@@ -2,17 +2,16 @@
 
 [🇹🇷 Türkçe](README.tr.md)
 
-Multi-IDE enterprise-grade multi-agent skill sistemi.
-Single Source of Truth: `src/skills/` → Cursor, Windsurf, Roo Code, Aider/Copilot, Antigravity.
+An enterprise-grade, multi-IDE multi-agent skill ecosystem designed to bring deterministic software-factory workflows to AI coding IDEs.
+Single Source of Truth: `src/skills/` → Cursor, Windsurf, Roo Code, Aider/Copilot, and Antigravity.
 
-> **Claude Code kullanıyorsan:** → [claude-agency](https://github.com/GktuOktay/claude-agency)
-> Native subagent, hooks ve MCP entegrasyonu olan Claude Code'a özel repo.
+> **Using Claude Code?** → See [claude-agency-v2](https://github.com/GktuOktay/claude-agency-v2) *(supersedes the archived [claude-agency](https://github.com/GktuOktay/claude-agency))* for native subagents, hooks-enforced gates, and Claude Code workflows.
 
 ---
 
-## Desteklenen IDE'ler
+## Supported IDEs
 
-| IDE | Format | Çıktı |
+| IDE | Format | Output |
 |---|---|---|
 | Cursor | `.mdc` | `rules/*.mdc` |
 | Windsurf | `.windsurfrules` | `.windsurfrules` |
@@ -22,7 +21,7 @@ Single Source of Truth: `src/skills/` → Cursor, Windsurf, Roo Code, Aider/Copi
 
 ---
 
-## Kurulum
+## Installation
 
 ```bash
 git clone https://github.com/GktuOktay/autonomous-agency.git
@@ -30,69 +29,69 @@ cd autonomous-agency
 python setup.py
 ```
 
-Sadece Cursor/Windsurf için:
+For Cursor/Windsurf only:
 ```bash
 python setup.py --cursor-only
 ```
 
-Sadece Antigravity için:
+For Antigravity only:
 ```bash
 python setup.py --antigravity-only
 ```
 
 ---
 
-## Yapı
+## Repository Structure
 
-```
+```text
 autonomous-agency/
-├── src/skills/              # Single Source of Truth — tüm skill'ler buradan derlenir
-│   ├── 01_orchestrators/    # Orkestratörler
-│   ├── 02_specialists/      # Domain uzmanları
-│   ├── 03_quality_gates/    # Kalite kapıları
-│   ├── 04_meta/             # Meta skill'ler
-│   └── _TEMPLATE/           # Yeni skill şablonu
-├── .agents/skills/          # Antigravity / agent-runner formatı
-├── rules/                   # Cursor .mdc çıktısı (build sonrası oluşur)
+├── src/skills/              # Single Source of Truth — all skills are compiled from here
+│   ├── 01_orchestrators/    # Orchestrators
+│   ├── 02_specialists/      # Domain specialists
+│   ├── 03_quality_gates/    # Quality gates
+│   ├── 04_meta/             # Meta skills
+│   └── _TEMPLATE/           # New skill template
+├── .agents/skills/          # Antigravity / agent-runner format
+├── rules/                   # Cursor .mdc output (generated on build)
 ├── docs/
-│   ├── en/                  # İngilizce dokümantasyon
-│   └── tr/                  # Türkçe dokümantasyon
-└── setup.py                 # Build scripti
+│   ├── en/                  # English documentation
+│   └── tr/                  # Turkish documentation
+└── setup.py                 # Multi-IDE build script
 ```
 
 ---
 
-## Skill Şablonu
+## Skill Template
 
-Yeni skill için `src/skills/_TEMPLATE/SKILL.md`'yi kopyala:
+To create a new skill, copy `src/skills/_TEMPLATE/SKILL.md`:
 
 ```bash
-cp -r src/skills/_TEMPLATE src/skills/04_meta/yeni-skill
-# SKILL.md'yi düzenle
+cp -r src/skills/_TEMPLATE src/skills/04_meta/my-new-skill
+# Edit SKILL.md
 python setup.py
 ```
 
 ---
 
-## Dokümantasyon
+## Documentation
 
-| Döküman | İçerik |
+| Document | Contents |
 |---|---|
-| [Architecture](docs/en/core/ARCHITECTURE.md) | Sistem mimarisi |
-| [Hierarchy Protocol](docs/en/core/HIERARCHY_PROTOCOL.md) | Agent hiyerarşisi |
-| [Skills Catalog](docs/en/catalogs/SKILLS_CATALOG.md) | Tüm skill listesi |
-| [Installation](docs/en/core/INSTALLATION.md) | Kurulum detayları |
-| [Principles](docs/en/core/PRINCIPLES.md) | Mühendislik prensipleri |
+| [Architecture](docs/en/core/ARCHITECTURE.md) | System architecture |
+| [Hierarchy Protocol](docs/en/core/HIERARCHY_PROTOCOL.md) | Agent hierarchy |
+| [Skills Catalog](docs/en/catalogs/SKILLS_CATALOG.md) | Complete skills list |
+| [Installation](docs/en/core/INSTALLATION.md) | Detailed installation guide |
+| [Principles](docs/en/core/PRINCIPLES.md) | Engineering principles |
 
 ---
 
-## Fark: autonomous-agency vs claude-agency
+## autonomous-agency vs claude-agency
 
-| | `autonomous-agency` | `claude-agency` |
+| | `autonomous-agency` | `claude-agency` / `claude-agency-v2` |
 |---|---|---|
-| **Hedef** | Cursor, Windsurf, Cline, Aider | Yalnızca Claude Code |
-| **Build** | `setup.py` compile pipeline | Direkt, compile yok |
-| **Subagent** | Yok | 5 native agent |
-| **Hooks** | Yok | 4 tool-call hook |
-| **MCP** | Yok | 4 server |
-| **CLAUDE.md** | Yok | Var (4KB) |
+| **Target** | Cursor, Windsurf, Cline, Aider, Antigravity | Claude Code only |
+| **Build** | `setup.py` compile pipeline | Native / hook-enforced harness |
+| **Subagents** | Skill-based | Native subagents |
+| **Hooks** | IDE-dependent | Native tool-call hooks & gates |
+| **MCP** | Optional per IDE | Integrated MCP workflow |
+| **CLAUDE.md** | None | Included |

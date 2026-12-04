@@ -1,5 +1,5 @@
 ---
-name: pptx
+name: pptx-tool
 description: "PowerPoint (.pptx) sunumları oluşturmak ve düzenlemek için yetenek."
 license: Proprietary. LICENSE.txt has complete terms
 ---

@@ -1,5 +1,5 @@
 ---
-name: anti-sycophancy
+name: critical-critique-gate
 description: "Yapay zekanın kullanıcı fikirlerini ve hatalı kod yönlendirmelerini körü körüne onaylamasını engeller. Yapıcı itiraz eder, riskleri gösterir ve doğru alternatifi sunar."
 alwaysApply: true
 ---

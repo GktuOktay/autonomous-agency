@@ -1,5 +1,5 @@
 ---
-name: High-End Visual Design Standards
+name: high-end-visual-design
 description: Üst düzey, lüks ve premium kullanıcı arayüzü (UI) tasarımı prensipleri. Glassmorphism, optik hizalama, premium renk paletleri ve mikro etkileşimler gibi ince detaylara odaklanır.
 ---
 

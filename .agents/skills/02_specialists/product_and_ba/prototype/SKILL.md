@@ -1,5 +1,5 @@
 ---
-name: Rapid Prototyping
+name: prototype
 description: "Hızlı prototipleme, MVP geliştirme ve farklı tasarım aslına uygunluk seviyelerinde doğru aracı seçme stratejileri."
 ---
 

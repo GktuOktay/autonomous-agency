@@ -1,5 +1,5 @@
 ---
-name: Software Composition and Dependency Auditing
+name: dependency-audit-gate
 description: "Proje bağımlılıklarındaki (npm, pip vb.) CVE zafiyetlerinin taranması, supply chain güvenliği ve versiyon güncellemeleri."
 alwaysApply: false
 ---
